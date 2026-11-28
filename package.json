@@ -1,0 +1,64 @@
+{
+  "name": "aurel-residences",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AUREL — Residences Beyond Ordinary. An immersive 3D architectural showroom and property sales website.",
+  "license": "MIT",
+  "author": "JonathanClintonW (https://github.com/JonathanClintonW)",
+  "homepage": "https://github.com/JonathanClintonW/aurel-property-website#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JonathanClintonW/aurel-property-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JonathanClintonW/aurel-property-website/issues"
+  },
+  "keywords": [
+    "threejs",
+    "react-three-fiber",
+    "nextjs",
+    "real-estate",
+    "architecture",
+    "3d",
+    "digital-twin",
+    "webgl",
+    "showroom",
+    "floor-plan"
+  ],
+  "scripts": {
+    "dev": "next dev -p 3420",
+    "build": "next build",
+    "start": "next start -p 3420",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "node scripts/copy-decoders.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@gsap/react": "2.1.2",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "framer-motion": "14.14.0",
+    "gsap": "3.15.1",
+    "lucide-react": "1.82.0",
+    "next": "16.4.6",
+    "pdf-lib": "1.17.1",
+    "postprocessing": "6.39.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0",
+    "zod": "4.6.7",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3"
+  }
+}
